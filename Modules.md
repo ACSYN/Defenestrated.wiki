@@ -4,7 +4,7 @@ There are general modules that can increase viewing range, damage, armor, and ac
 
 Base modules are technically structures but are called modules due to their ability to increase the ability of the base and surrounding units. See Structures for more info.
 
-Modules specific to vehicles increase speed, agility, and capacity for troops. These modules include geared up drive shafts, four-wheel drive, and extended beds.
+Modules specific to ground vehicles increase speed, agility, and capacity for troops. These modules include geared up drive shafts, four-wheel drive, and extended beds.
 
 Modules specific to aircraft increase speed, agility, and payload. These modules include increased torque, fly by wire systems, and larger warheads.
 
