@@ -1,1 +1,15 @@
+There are six types of naval warships: Patrol Boats, Destroyers, Cruisers, Battleships, Submarines and Aircraft Carriers.
+
+Patrol Boats are small boats with a crew of about ten. These boats are quick but are equipped with only a machine gun on either side and little armor. These ships are best used for scouting out locations of enemy ships but are likely to be destroyed as soon as they are spotted. With enough caution, these ships can escape immediate detection and escape to friendly waters.
+
+Destroyers are the next step up from patrol boats. With a crew of about 100, these ships can travel fairly quickly and have a dual cannon turret towards the middle with two single cannon turrets on the bow and the stern. Each cannon equates to that of a tank's turret. These ships are best used for hit-and-run tactics as they can deal decent damage and can flee fairly quickly.
+
+Cruisers have a crew of about 300. These ships move at a moderate speed with a dual cannon turret on either end as well as a single cannon turret on either end. These ships are better used as pilot fish that remain near a Battleship for protection in exchange for support. With moderate speed and good potential for dealing crippling damage, these ships are a good balance between speed and firepower.
+
+Battleships are large, powerful ships with a crew of 500. These ships are enormous and expensive as well as fairly slow making them and inefficient use of resources if not used wisely. The ships have two triple cannon turrets on the bow and two dual cannon turrets on the stern. Anything less than a cruiser will be utterly destroyed by this monster ship but three or four cruisers or even a battleship with couple of destroyers can take on a lone battleship.
+
+Aircraft Carriers are the biggest, slowest, and most expensive ships in the fleet. These ships can hold up to 20 aircraft and require a crew of 1000. Armed with only four single cannon turrets, these ships are not meant for ship v ship combat but rather long ranged combat with aircraft. Due to their sheer size, they can take several blows without sinking but are incapable of self defense. Best kept towards the rear of the formation, aircraft carriers can deploy deadly bombers that can easily sink a cruiser but in return it is easily destroyed.
+
+Submarines are moderately fast and can submerge themselves so they can only be detected by SONAR modules. Submarines operate with a crew of 30 and can sink a battleship with two well aimed torpedoes. Submarines are loaded with 10 powerful and accurate torpedoes but once the supply is depleted, the only weapon on the submarine is a single machine gun near the hatch of the submarine. Once out of torpedoes, a submarine should be recalled to the main fleet in order to remain idle for the remainder of the battle and minimize casualties.
+
 This is all I have for Naval Warships. I'll add more later.
