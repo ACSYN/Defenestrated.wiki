@@ -1,0 +1,1 @@
+This is the page for Open Battles. I'll get to it later.
