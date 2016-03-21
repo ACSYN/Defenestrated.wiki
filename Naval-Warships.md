@@ -1,1 +1,1 @@
-This is the page for Naval Warships. I'll get to it later.
+This is all I have for Naval Warships. I'll add more later.
