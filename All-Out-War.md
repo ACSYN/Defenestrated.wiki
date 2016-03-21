@@ -1,0 +1,1 @@
+This is the page for All Out War. I'll get to it later.
