@@ -1,3 +1,11 @@
 The unit types and positions of the opposing army will remain shrouded in mystery until encountered when they enter the viewing range of any unit under your control. After a unit leaves the viewing range, it will disappear again. Certain modules will allow vehicles to see farther and different terrains, such as mountains, will limit a unit's viewing range. On small maps, viewing ranges will not matter due to the close proximity of the battle. On large maps, viewing ranges of different vehicles will be essential to tactics and strategy as quick hit-and-run strikes can be results of strategies that utilize limited viewing ranges. Although you can't see what the opposing player's viewing range is, a safe rule of play is "If I can't see you, you can't see me."
 
+The combat mechanics for different units, regardless of general class, may vary. There will only really be a few different ways to command combat. 
+
+Tanks, artillery, and turrets on naval warships will all be similar in an 'Artillery' type attack. When a turret is selected, a circle indicating the damage radius of the shell will appear and follow the mouse until assigned to a target by another click. 'Artillery' attacks are limited to a certain range within which they can fire.
+
+Aircraft, infantry and mounted machine guns will have a 'Machine Gun' type attack. These attacks will be represented by a cone showing how the accuracy will decrease as the target is farther away. These attacks do have limited range but will damage anything inside the cone. The range of these attacks can be decreased by walls. Depending on what the unit is, aiming the attack will be different. The aircraft attack will fire in whatever direction the aircraft is flying while mounted machine guns can me aim using the mouse.
+
+Special attacks such as dropping a payload on a target will vary in how they are used. When a bomber is selected, the drop payload option can be selected and the bombs will damage the area directly below the bomber as it moves for that turn. AA guns will automatically target and fire at the assigned target until the target leaves its range or is destroyed. Machine gun towers are fully automated and will fire at the nearest enemy unit, regardless of type.
+
 This is all I have for General Game Mechanics. I'll add more later.
