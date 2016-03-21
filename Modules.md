@@ -2,6 +2,8 @@ Modules are a sort of equipment that can be used to modify a unit's ability. A r
 
 There are general modules that can increase viewing range, damage, armor, and accuracy. These include radar dishes, reinforced steel, rifled barrels, and larger shells. General modules can be equipped to any unit to increase their strategic ability.
 
+Base modules are technically structures but are called modules due to their ability to increase the ability of the base and surrounding units. See Structures for more info.
+
 Modules specific to vehicles increase speed, agility, and capacity for troops. These modules include geared up drive shafts, four-wheel drive, and extended beds.
 
 Modules specific to aircraft increase speed, agility, and payload. These modules include increased torque, fly by wire systems, and larger warheads.
