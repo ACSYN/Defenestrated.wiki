@@ -2,4 +2,6 @@ Structures are buildings that can be included in base designs. These structures 
 
 In single battles, the only structures available are defensive turrets, base modules, and barriers. Defensive turrets include artillery, machine gun towers, and Anti-Aircraft guns. Barriers include walls, barbed wire, and tank traps. Base modules include radar arrays, power relays, and power generators.
 
+In Campaigns and AOW, additional resource collectors and unit builders are available. Resource collectors include drills, quarries, and mines. Although their are not different types of resources, certain collectors can only be build on particular terrain. A drill for example can only be build on flat terrain while a quarry must be in a valley and a mine can only be built into a hill. Unit builders include barracks, factories, and airfields. Barracks produce infantry. Factories produce both aircraft and ground vehicles but an airfield is required to launch new aircraft. Airfields also allow the transfer of resources between bases on the general Campaign/AOW territory map.
+
 This is all I have for Structures. I'll add more later.
