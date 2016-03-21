@@ -1,1 +1,1 @@
-This is the page for aircraft. I'll get to it later.
+This is the page for Aircraft. I'll get to it later.
