@@ -1,5 +1,5 @@
 Base v Base Battles are battles where both armies have their resources divided into structure and unit budgets. Due to the nature of this game mode, there will never be a situation where this will be a scenario in a Campaign or AOW. With that in mind, this game mode can be thought of as a cross between a Single Battle and AOW. This means we will have elements of AOW but the battle will have no lasting effect on any longterm strategy due to the fact that it is a Single Battle.
 
-Base v Base Battles are just like sieges but both armies have bases that can produce resources and units even after the battle begins. This produces a long a grueling tug of war where both armies attempt to push the other back to their base and take the command center, this can be achieved by advancing to the opposing base and taking the command center, dead or alive.
+Base v Base Battles are just like sieges but both armies have bases that can produce resources and units even after the battle begins. This produces a long and grueling tug of war where both armies attempt to push the other back to their base and take the command center, this can be achieved by advancing to the opposing base and taking the command center, dead or alive.
 
 This is all I have for Base v Base Battles. I'll add more later.
