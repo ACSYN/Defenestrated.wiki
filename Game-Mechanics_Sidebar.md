@@ -1,1 +1,0 @@
-This is the sidebar for game mechanics. I'll get to it later.
