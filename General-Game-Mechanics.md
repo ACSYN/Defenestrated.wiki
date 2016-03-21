@@ -1,1 +1,1 @@
-This is the page for general game mechanics. I'll get to it later.
+This is the page for General Game Mechanics. I'll get to it later.
