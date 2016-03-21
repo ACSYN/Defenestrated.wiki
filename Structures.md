@@ -1,0 +1,1 @@
+This is the page for Structures. I'll add more later.
