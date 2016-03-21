@@ -1,1 +1,1 @@
-This is the page for ground vehicles. I'll get to it later.
+This is the page for Ground Vehicles. I'll get to it later.
