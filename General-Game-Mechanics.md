@@ -1,1 +1,3 @@
-This is the page for General Game Mechanics. I'll get to it later.
+The unit types and positions of the opposing army will remain shrouded in mystery until encountered when they enter the viewing range of any unit under your control. After a unit leaves the viewing range, it will disappear again. Certain modules will allow vehicles to see farther and different terrains, such as mountains, will limit a unit's viewing range. On small maps, viewing ranges will not matter due to the close proximity of the battle. On large maps, viewing ranges of different vehicles will be essential to tactics and strategy as quick hit-and-run strikes can be results of strategies that utilize limited viewing ranges. Although you can't see what the opposing player's viewing range is, a safe rule of play is "If I can't see you, you can't see me."
+
+This is all I have for General Game Mechanics. I'll add more later.
